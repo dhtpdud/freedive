@@ -40,14 +40,13 @@ internal object VoicePreference {
     var language = SpeechLanguage.DEVICE
 }
 
-private val Context.chinese get() = resources.configuration.locales[0].language == "zh"
+private val Context.language get() = resources.configuration.locales[0].language
 
-internal fun Destination.example(context: Context) =
-    if (context.chinese) "打开$chineseName" else "Open $title"
+internal fun Destination.example(context: Context) = example(context.language)
 
 internal fun PhoneTask.displayName(context: Context) = when (this) {
     is WebSearch -> site.label
-    is Destination -> if (context.chinese) chineseName else title
+    is Destination -> displayName(context.language)
     is MapSearch -> context.getString(R.string.map)
     is CalendarDay -> context.getString(R.string.day)
 }
@@ -59,7 +58,7 @@ internal class CommandDialogs(
     private val stopTimer: () -> Unit
 ) {
     private var current: AlertDialog? = null
-    private val zh get() = activity.chinese
+    private val zh get() = activity.language == "zh"
     private fun dp(value: Int) = (activity.resources.displayMetrics.density * value).roundToInt()
 
     fun dismiss() {
@@ -170,7 +169,7 @@ internal class CommandDialogs(
             .setPositiveButton(R.string.phrases, null)
             .setNegativeButton(R.string.close, null).create()
         fun add(english: String, chinese: String, aliases: String = "", target: Destination? = null) {
-            val example = if (zh) chinese else english
+            val example = target?.example(activity) ?: if (zh) chinese else english
             val row = Button(activity, null, android.R.attr.borderlessButtonStyle).apply {
                 isAllCaps = false
                 text = example

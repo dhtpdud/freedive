@@ -1,0 +1,10 @@
+<resources>
+    <string name="pill_ask">Freedive에 물어보기</string>
+    <string name="pill_starting">음성을 시작하는 중…</string>
+    <string name="pill_talk">말하거나 입력하기</string>
+    <string name="pill_listening">듣는 중</string>
+    <string name="pill_finishing">마무리하는 중…</string>
+    <string name="pill_type">입력으로 전환</string>
+    <string name="pill_stop">듣기 중지</string>
+    <string name="pill_options">옵션 더보기</string>
+</resources>

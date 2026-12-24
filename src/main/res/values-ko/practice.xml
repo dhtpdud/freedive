@@ -1,0 +1,13 @@
+<resources>
+    <!-- The practice list understands these commands only in English and Chinese. -->
+    <string name="circle_tide">Circle Tide</string>
+    <string name="point_reef">Point to Reef</string>
+    <string name="underline_tide">Underline Tide</string>
+    <string name="draw_wave">Draw a wave</string>
+    <string name="draw_star">Draw a star</string>
+    <string name="draw_heart">Draw a heart</string>
+    <string name="practice_ink">연습 카드에 그린 그림</string>
+    <string name="practice_hint">“%1$s”를 입력하거나 ‘중지’를 탭해 지우세요.</string>
+    <string name="practice_clipped">카드 전체가 보이도록 공간을 확보한 뒤 다시 시도하세요.</string>
+    <string name="practice_cleared">그림을 지웠어요. 다시 그리려면 ‘미리보기’를 탭하세요.</string>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="apps">내 앱</string>
+    <string name="app_search">앱 찾기</string>
+    <string name="app_lookup">“%1$s” 찾아보기</string>
+    <string name="app_lookup_help">이 기기에서 이름이 정확히 일치하는 앱을 확인할까요?</string>
+    <string name="app_help">앱 이름이나 패키지 이름으로 검색하세요. 이름은 이 기기에만 남아요. 확인을 누르면 앱이 열려요.</string>
+    <string name="app_empty">일치하는 앱이 없어요. 다른 이름으로 찾아보세요.</string>
+    <string name="app_duplicate">중복된 이름 · %1$s</string>
+    <string name="launch_app">앱 실행: %1$s</string>
+    <string name="app_question">“%1$s” 앱을 열까요?\n%2$s</string>
+    <string name="app_checking">이 기기의 앱을 확인하는 중…</string>
+    <string name="app_missing">이 기기에 일치하는 앱이 없어요.</string>
+    <string name="app_changed">앱이 변경되었거나 사용할 수 없어요. 다시 미리보기 하세요.</string>
+    <string name="app_ambiguous">이름이 같은 앱이 여러 개예요. 런처에서 직접 여세요.</string>
+</resources>

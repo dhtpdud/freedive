@@ -1,0 +1,17 @@
+<resources>
+    <string name="voice_language">음성 언어</string>
+    <string name="voice_choice">음성 · %1$s</string>
+    <string name="voice_default">기기 기본값</string>
+    <string name="voice_available">기기 내 음성 엔진을 찾았어요. 언어 팩은 휴대전화마다 달라요.</string>
+    <string name="voice_absent">기기 내 음성 엔진이 없어요. 대신 명령을 입력하세요.</string>
+    <string name="language_changed">언어를 설정했어요. ‘말하기’를 탭해 사용해 보세요.</string>
+    <string name="voice_more">다른 언어</string>
+    <string name="voice_loading">음성 언어를 확인하는 중…</string>
+    <string name="voice_installed">설치된 음성 언어</string>
+    <string name="voice_unverified">휴대전화 언어예요. 음성 지원 여부는 기기마다 달라요.</string>
+    <string name="voice_no_packs">음성 팩을 찾지 못했어요. 입력은 계속 할 수 있어요.</string>
+    <string name="voice_code_hint">이름 또는 코드(예: ko-KR)</string>
+    <string name="voice_no_match">일치하는 언어가 없어요. 언어 코드를 입력할 수 있어요.</string>
+    <string name="voice_use_code">코드 사용</string>
+    <string name="voice_code_error">언어를 선택하거나 ko-KR 같은 코드를 입력하세요.</string>
+</resources>

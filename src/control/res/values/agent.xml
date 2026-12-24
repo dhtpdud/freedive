@@ -106,7 +106,6 @@
     <string name="agent_type_search">Enter “%1$s” in %2$s and search</string>
     <string name="agent_submit">Search for the text in the focused field</string>
     <string name="agent_type">Enter “%1$s” in %2$s</string>
-    <string name="agent_scroll">Scroll %1$s</string>
     <string name="agent_point">Here is %1$s</string>
     <string name="agent_canvas_missing">No clear space to draw here. Try a larger canvas.</string>
     <string name="agent_paper_lost">The drawing surface closed. Check the app and try again.</string>

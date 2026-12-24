@@ -38,6 +38,44 @@ enum class Destination(
     ACCESSIBILITY("Accessibility settings", "无障碍设置", "accessibility", "辅助功能设置")
 }
 
+// Keep each name in the Korean vocabulary so an example always opens what it shows.
+private val Destination.koreanName get() = when (this) {
+    Destination.WIFI -> "Wi-Fi 설정"
+    Destination.BLUETOOTH -> "블루투스 설정"
+    Destination.DISPLAY -> "디스플레이 설정"
+    Destination.SOUND -> "소리 설정"
+    Destination.BATTERY -> "배터리 절약 설정"
+    Destination.SETTINGS -> "설정"
+    Destination.CAMERA -> "카메라"
+    Destination.CALCULATOR -> "계산기"
+    Destination.MAPS -> "지도"
+    Destination.BROWSER -> "브라우저"
+    Destination.ALARMS -> "알람"
+    Destination.CALENDAR -> "캘린더"
+    Destination.CONTACTS -> "연락처"
+    Destination.FILES -> "파일 관리자"
+    Destination.GALLERY -> "갤러리"
+    Destination.MUSIC -> "음악 앱"
+    Destination.APPS -> "앱 설정"
+    Destination.NETWORK -> "네트워크 설정"
+    Destination.STORAGE -> "저장공간 설정"
+    Destination.LANGUAGE -> "언어 설정"
+    Destination.DATE_TIME -> "날짜 및 시간 설정"
+    Destination.ACCESSIBILITY -> "접근성 설정"
+}
+
+internal fun Destination.displayName(language: String) = when (language) {
+    "zh" -> chineseName
+    "ko" -> koreanName
+    else -> title
+}
+
+internal fun Destination.example(language: String) = when (language) {
+    "zh" -> "打开$chineseName"
+    "ko" -> "$koreanName 열어 줘"
+    else -> "Open $title"
+}
+
 data class MapSearch(val place: String) : PhoneTask {
     init {
         require(validPlace(place))

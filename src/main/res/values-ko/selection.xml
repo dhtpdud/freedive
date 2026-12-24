@@ -1,0 +1,6 @@
+<resources>
+    <string name="selection_action">Freedive 계산</string>
+    <string name="selection_note">이 기기에서 처리했어요. 선택한 텍스트는 바뀌지 않아요.</string>
+    <string name="selection_unsupported">계산식, 단위 변환 또는 회의 시간을 선택하세요</string>
+    <string name="selection_examples">“18 × 4”, “5 miles to km”, “9 am in Vancouver to Tokyo”를 사용해 보세요.</string>
+</resources>

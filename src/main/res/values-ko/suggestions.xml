@@ -1,0 +1,4 @@
+<resources>
+    <string name="suggestion">“%1$s” 미리보기</string>
+    <string name="suggestion_help">이 명령을 찾으셨나요?</string>
+</resources>

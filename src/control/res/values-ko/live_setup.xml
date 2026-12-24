@@ -1,0 +1,36 @@
+<resources>
+    <string name="live_sessions">라이브 세션</string>
+    <string name="live_sessions_detail">사용 가능한 API 키로 화면과 마이크를 OpenAI 또는 Google과 공유</string>
+    <string name="live_plan_limit">ChatGPT 로그인은 텍스트와 이미지를 지원해요. 라이브 오디오와 동영상에는 별도의 API 키가 필요해요.</string>
+    <string name="live_native">GPT-Live 1.2</string>
+    <string name="live_disclosure">승인하면 Pip이 최대 10분 동안 화면 전체와 마이크를 OpenAI와 공유해요. ‘스크린샷 공유’가 꺼져 있어도 다른 앱과 알림까지 포함돼요.</string>
+    <string name="live_billing">OpenAI는 통화와 작업 요금을 ChatGPT와 별도로 청구해요. 공유를 끝내려면 Pip에서 ‘중지’를 탭하세요.</string>
+    <string name="live_planner_hint">작업에 사용할 OpenAI 채팅 모델을 선택하세요. GPT-Live를 이용할 수 있는 API 키가 필요해요.</string>
+    <string name="live_choose_planner">OpenAI 모델 선택</string>
+    <string name="live_needs_agent">Pip이 여러 앱의 컨트롤을 읽고 사용할 수 있도록 설정에서 에이전트 모드를 켜세요.</string>
+    <string name="live_needs_access">Pip이 작업할 수 있도록 접근성에서 Freedive Control을 켜세요.</string>
+    <string name="live_ready">Pip은 앱에서 작업할 때 %1$s 모델을 사용해요.</string>
+    <string name="live_running">라이브 세션 진행 중</string>
+    <string name="live_needs_mic">세션을 시작하려면 마이크 사용을 허용하세요.</string>
+    <string name="live_open_settings">앱 정보 열기</string>
+    <string name="live_start">화면 전체와 마이크 공유</string>
+    <string name="live_end">라이브 세션 종료</string>
+    <string name="live_cancelled">화면 공유를 취소했어요. 세션을 시작하지 않았어요.</string>
+    <string name="live_cannot_start">공유를 시작하지 못했어요. 모델과 권한을 확인한 뒤 다시 시도하세요.</string>
+    <string name="live_overview">라이브 제공업체 선택</string>
+    <string name="live_comparison">GPT-Live는 대화하면서 Android 작업을 요청할 수 있어요. Gemini Live는 화면에 대해 대화할 수 있어요. 둘 다 별도의 공유 확인이 필요해요.</string>
+    <string name="live_keys">내 API 키를 사용하세요. 라이브 세션에는 요금이 부과될 수 있어요.</string>
+    <string name="gemini_choose">Gemini 모델 선택</string>
+    <string name="gemini_native">Gemini Live 1</string>
+    <string name="gemini_disclosure">최대 10분 동안 화면 전체와 마이크가 Google에 전송돼요. ‘스크린샷 공유’가 꺼져 있어도 다른 앱과 알림까지 포함돼요.</string>
+    <string name="gemini_billing">사용 가능한 유료 개발자 프로젝트를 사용하세요. Google이 사용료를 청구하고 데이터를 보관할 수 있어요. 개인적인 화면은 피하세요. 공유를 끝내려면 Pip에서 ‘중지’를 탭하세요.</string>
+    <string name="gemini_planner_hint">일반 작업에 사용할 Gemini 채팅 모델을 선택하세요. 라이브 세션은 음성과 화면 질문에만 Gemini Live 1을 사용해요.</string>
+    <string name="gemini_ready">대화만 할 수 있어요. Pip이 화면에 대한 질문에 답해요. 앱을 제어하려면 먼저 통화를 종료하세요.</string>
+    <string name="gemini_start">Google과 화면 및 마이크 공유</string>
+    <string name="gemini_needs_agent">화면 접근을 허용하려면 설정에서 에이전트 모드를 켜세요.</string>
+    <string name="gemini_needs_access">Pip이 ‘중지’ 버튼을 표시할 수 있도록 접근성에서 Freedive Control을 켜세요.</string>
+    <string name="gemini_connecting">Gemini Live에 연결하는 중…</string>
+    <string name="gemini_active">Google과 공유하는 중</string>
+    <string name="gemini_access">이 키로는 Gemini Live 1을 사용할 수 없어요. Google 프로젝트의 이용 권한을 확인하세요.</string>
+    <string name="gemini_unavailable">Gemini Live를 시작하지 못했어요. 인터넷 연결, 키, 화면 공유를 확인하세요.</string>
+</resources>

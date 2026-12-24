@@ -1,0 +1,26 @@
+<resources>
+    <string name="model_guide_title">모델 가이드</string>
+    <string name="model_guide_intro">휴대전화 작업에 쓸 모델 비교</string>
+    <string name="model_guide_selected">현재 모델 · %1$s</string>
+    <string name="model_guide_connect">제공업체나 로컬 서버 연결</string>
+    <string name="model_guide_current">현재 모델</string>
+    <string name="model_guide_compare">어떤 모델을 사용할까요?</string>
+    <string name="model_guide_first">여러 단계 작업에 가장 추천</string>
+    <string name="model_guide_multi">여러 단계 작업</string>
+    <string name="model_guide_supervised">지켜보면서 사용</string>
+    <string name="model_guide_testing">일반 테스트용</string>
+    <string name="model_guide_unrated">평가 없음</string>
+    <string name="model_guide_astra">긴 작업에 사용해 보세요. 소규모 시험에서 앱 변경 6개 중 3개를 완료했어요.</string>
+    <string name="model_guide_terra">긴 작업에 쓸 수 있는 다른 모델이에요. 같은 앱 변경 6개 중 1개를 완료했어요.</string>
+    <string name="model_guide_sol">사람이 단계를 확인하는 상태에서 앱을 탐색하고 그림을 편집했어요.</string>
+    <string name="model_guide_qwen">설정을 확인하고 간단한 탐색부터 해 보세요. 긴 작업은 계속 지켜보세요.</string>
+    <string name="model_guide_unrated_detail">이 모델은 확인된 자료가 많지 않아요. 먼저 Pip에게 화면에서 무언가를 찾아 달라고 하고 답을 확인하세요.</string>
+    <string name="model_guide_evidence">AndroidWorld 작업 6개는 이전 빌드에서 스크린샷을 사용해 시험했어요. 사용하는 앱에서 결과를 확인하세요. 라벨은 모델 ID를 사용하며, 서버에서 이름을 바꿀 수 있어요.</string>
+    <string name="model_guide_pair">%1$s · %2$s</string>
+    <string name="model_guide_images">이미지 지원</string>
+    <string name="model_guide_text">텍스트만</string>
+    <string name="model_guide_unknown">이미지 지원 여부 알 수 없음</string>
+    <string name="model_guide_goal">목표만</string>
+    <string name="model_guide_controls">텍스트와 컨트롤 공유됨</string>
+    <string name="model_guide_shared">스크린샷 켜짐</string>
+</resources>

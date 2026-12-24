@@ -1,0 +1,10 @@
+<resources>
+    <string name="device_battery">배터리 잔량은 %1$d%%예요.</string>
+    <string name="device_charging">배터리를 충전하고 있어요.</string>
+    <string name="device_charged">배터리가 완전히 충전되었어요.</string>
+    <string name="device_not_charging">배터리를 충전하고 있지 않아요.</string>
+    <string name="device_storage">내부 저장공간이 %1$s 남았어요.</string>
+    <string name="device_uptime">마지막으로 다시 시작한 후 %1$s 지났어요.</string>
+    <string name="device_android">Android %1$s</string>
+    <string name="device_unavailable">이 정보를 확인할 수 없어요.</string>
+</resources>

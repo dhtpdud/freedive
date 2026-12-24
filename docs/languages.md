@@ -6,7 +6,7 @@ You can open a supported Android destination or stop a task in 32 languages usin
 
 Open **Browse commands** in Typed, Assist or Control. Search for an app or settings page in any listed language. Try `cámara`, `電卓` or `калькулятор`. After at least two characters, the catalog can show a translated command such as `abre la cámara`. Selecting it opens a preview. Check the destination or tap **Stop**.
 
-The interface uses English or Simplified Chinese. Speech is separate. In Assist or Control, open **Speech language** and choose a locale or enter its language tag. Recognition requires a matching on-device engine and language pack. Some listed languages may be unavailable for speech recognition.
+The interface uses English, Korean or Simplified Chinese. On Android 13 or later, you can choose one under **App info › Language**. Speech is separate. In Assist or Control, open **Speech language** and choose a locale or enter its language tag. Recognition requires a matching on-device engine and language pack. Some listed languages may be unavailable for speech recognition.
 
 ## Teach a phrase
 

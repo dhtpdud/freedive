@@ -1,0 +1,15 @@
+<resources>
+    <string name="pip_answer_title">Pip의 답변</string>
+    <string name="pip_answer_move">Pip의 답변 이동</string>
+    <string name="pip_answer_close">Pip의 답변 닫기</string>
+    <string name="pip_follow_up_send">후속 질문 보내기</string>
+    <string name="pip_follow_up_expired">이 대화는 끝났어요. Pip에게 다시 물어보세요.</string>
+    <string name="pip_draft_title">이메일 초안</string>
+    <string name="pip_draft_move">이메일 초안 이동</string>
+    <string name="pip_draft_close">이메일 초안 삭제</string>
+    <string name="pip_draft_copy">초안 복사</string>
+    <string name="pip_draft_copied">복사됨</string>
+    <string name="pip_draft_copy_failed">복사하지 못했어요. 다시 시도하세요.</string>
+    <string name="pip_draft_open">메일 앱에서 열기</string>
+    <string name="pip_draft_open_failed">메일 앱이 열리지 않았어요. 초안을 복사할 수는 있어요.</string>
+</resources>

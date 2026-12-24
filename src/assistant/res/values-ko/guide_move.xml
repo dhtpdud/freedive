@@ -1,0 +1,4 @@
+<resources>
+    <string name="guide_move_top">가이드를 위로 이동</string>
+    <string name="guide_move_bottom">가이드를 아래로 이동</string>
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+    <string name="catalog">명령 둘러보기</string>
+    <string name="catalog_title">명령</string>
+    <string name="catalog_hint">검색</string>
+    <string name="catalog_help">32개 언어로 앱이나 설정 페이지를 찾을 수 있어요. “카메라”나 “cámara”로 검색해 보세요. 여기에서 실행하는 작업은 확인이 필요해요.</string>
+    <string name="close">닫기</string>
+    <string name="catalog_empty">일치하는 명령이 없어요. “카메라”나 “camera”로 검색해 보세요.</string>
+    <string name="timer">타이머</string>
+    <string name="map">장소 찾기</string>
+    <string name="day">날짜 선택</string>
+    <string name="duration">시간</string>
+    <string name="seconds">초</string>
+    <string name="minutes">분</string>
+    <string name="hours">시간</string>
+    <string name="duration_error">1초부터 24시간까지 정수로 입력하세요.</string>
+    <string name="timer_disclosure">타이머가 실행되는 동안 화면이 켜져 있어요. Freedive에서 나가면 타이머가 멈춰요.</string>
+    <string name="timer_question">카운트다운을 시작할까요? (%1$s) 화면이 계속 켜져 있어요. Freedive에서 나가면 타이머가 멈춰요.</string>
+    <string name="timer_replace">타이머를 새로 바꿀까요? (%1$s) 화면이 계속 켜져 있어요. Freedive에서 나가면 타이머가 멈춰요.</string>
+    <string name="timer_started">타이머가 실행 중이에요. Freedive를 열어 두세요.</string>
+    <string name="timer_on_hold">타이머를 일시중지했어요. 다시 시작하거나 ‘중지’를 탭해 지우세요.</string>
+    <string name="timer_done">시간이 다 되었어요</string>
+    <string name="timer_paused">%1$s · 일시중지됨</string>
+    <string name="timer_left">%1$s 남음</string>
+    <string name="pause">일시중지</string>
+    <string name="resume">다시 시작</string>
+    <string name="web_search">%1$s에서 “%2$s” 검색</string>
+    <string name="place">장소 이름</string>
+    <string name="place_error">장소를 하나만 입력하세요.</string>
+    <string name="map_question">“%1$s”을(를) 검색할까요? 지도 앱이 이 텍스트를 받으며, 인터넷에 연결할 수 있어요.</string>
+    <string name="calendar_question">캘린더에서 %1$s 날짜를 열까요?</string>
+</resources>

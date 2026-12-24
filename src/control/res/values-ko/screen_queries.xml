@@ -1,0 +1,14 @@
+<resources>
+    <string name="step_read_selection">“%1$s” 선택 상태 읽기</string>
+    <string name="screen_no_selection">단일 선택 그룹에서 라벨이 정확히 일치하는 항목이 하나만 보여야 해요.</string>
+    <string name="screen_selected">“%1$s” 항목은 선택된 것으로 표시되어 있어요.</string>
+    <string name="screen_not_selected">“%1$s” 항목은 선택된 것으로 표시되어 있지 않아요.</string>
+    <string name="step_read_row">“%1$s” 행 읽기</string>
+    <string name="step_duration">“%1$s”에 표시된 시간 읽기</string>
+    <string name="screen_no_duration">그 제목과 라벨이 있는 재생 시간이 함께 보이는 행이 하나만 있어야 해요.</string>
+    <string name="step_search_app">이 앱에서 “%1$s” 검색</string>
+    <string name="screen_no_row">그 라벨의 전체 행을 하나로 읽지 못했어요.</string>
+    <string name="screen_no_search">검색 버튼이 있거나, 찾기 또는 검색 버튼과 빈 입력란 하나가 있어야 해요. 단계별로 하려면 ‘라벨’을 사용해 보세요.</string>
+    <string name="step_seek">“%2$s” 항목이 보일 때까지 %1$s</string>
+    <string name="screen_seek_end">“%1$s” 항목을 찾지 못하고 스크롤을 멈췄어요.</string>
+</resources>

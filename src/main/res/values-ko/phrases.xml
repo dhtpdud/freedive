@@ -1,0 +1,12 @@
+<resources>
+    <string name="phrases">내 문구</string>
+    <string name="phrase_hint">원하는 언어로 문구 입력</string>
+    <string name="phrase_destination">열 대상 선택</string>
+    <string name="phrase_help">이 기기에 문구를 저장하세요. 홈 화면에서 똑같이 입력하거나 말하면 돼요. 열기 전에 대상을 확인하세요. 개인정보는 넣지 마세요.</string>
+    <string name="phrase_save">저장</string>
+    <string name="phrase_saved">저장했어요. 맞춤법과 문장 부호를 똑같이 사용하세요.</string>
+    <string name="phrase_invalid">96자 이하의 새 문구를 입력하세요. 단어와 공백을 사용할 수 있어요. 기본 명령과 이미 저장한 문구는 쓸 수 없어요.</string>
+    <string name="phrase_inactive">사용할 수 없음</string>
+    <string name="phrase_remove">삭제</string>
+    <string name="phrase_forget">“%1$s” 삭제</string>
+</resources>

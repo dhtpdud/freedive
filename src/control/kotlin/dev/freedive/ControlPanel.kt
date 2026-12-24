@@ -882,12 +882,7 @@ internal class ControlPanel(
             is Search -> getString(R.string.step_search_app, step.text)
             is WaitFor -> getString(R.string.step_wait, step.label)
             is Open -> describeLaunch(step)
-            is Scroll -> getString(when (step.direction) {
-                ScrollDirection.UP -> R.string.step_up
-                ScrollDirection.DOWN -> R.string.step_down
-                ScrollDirection.LEFT -> R.string.step_left
-                ScrollDirection.RIGHT -> R.string.step_right
-            })
+            is Scroll -> getString(step.direction.label)
             Back -> getString(R.string.step_back)
             Home -> getString(R.string.step_home)
             Recents -> getString(R.string.step_recents)
@@ -895,6 +890,13 @@ internal class ControlPanel(
             Stop -> getString(R.string.stop)
         }
     }
+}
+
+internal val ScrollDirection.label get() = when (this) {
+    ScrollDirection.UP -> R.string.step_up
+    ScrollDirection.DOWN -> R.string.step_down
+    ScrollDirection.LEFT -> R.string.step_left
+    ScrollDirection.RIGHT -> R.string.step_right
 }
 
 internal fun pipMicrophoneOffMessage(voice: LocalVoice) =

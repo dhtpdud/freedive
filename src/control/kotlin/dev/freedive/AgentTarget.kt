@@ -19,7 +19,7 @@ internal data class AgentTarget(
             if (action is AgentAction.Type && action.submit) R.string.agent_type_search else R.string.agent_type,
             step.text, item.label
         )
-        is ControlStep.Scroll -> context.getString(R.string.agent_scroll, step.direction.name.lowercase())
+        is ControlStep.Scroll -> context.getString(step.direction.label)
         is ControlStep.Point -> if (item.target.visualOnly) context.getString(R.string.agent_point_icon)
             else context.getString(R.string.agent_point, item.label)
         else -> error("Unbound step")

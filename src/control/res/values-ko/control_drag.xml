@@ -1,0 +1,4 @@
+<resources>
+    <string name="step_drag">“%1$s” 항목을 “%2$s” 위치로 드래그</string>
+    <string name="screen_role_drag">드래그 가능</string>
+</resources>

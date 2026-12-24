@@ -1,0 +1,4 @@
+<resources>
+    <string name="pip_redirect">새 지시를 보내고 Pip 중단</string>
+    <string name="pip_display_end">중지하고 디스플레이 닫기</string>
+</resources>

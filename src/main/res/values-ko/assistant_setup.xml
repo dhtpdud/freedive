@@ -1,0 +1,17 @@
+<resources>
+    <string name="setup_title">어시스턴트 설정</string>
+    <string name="setup_gesture">Freedive 제스처</string>
+    <string name="setup_assigned">지정됨</string>
+    <string name="setup_unassigned">지정 안 됨</string>
+    <string name="setup_unknown">알 수 없음</string>
+    <string name="setup_speech">기기 내 음성 엔진</string>
+    <string name="setup_detected">감지됨</string>
+    <string name="setup_missing">감지되지 않음</string>
+    <string name="setup_mic">마이크 권한</string>
+    <string name="setup_granted">허용됨</string>
+    <string name="setup_denied">허용 안 됨</string>
+    <string name="setup_type">“Open Reef”를 입력하고 ‘%1$s’ 버튼을 탭하세요. 따로 설정할 필요가 없어요.</string>
+    <string name="setup_voice_try">음성을 써 보려면 ‘말하기’를 탭하고 “Open Reef”라고 말하세요.</string>
+    <string name="setup_voice_permission">음성을 쓰려면 ‘말하기’를 탭하세요. 마이크 사용을 허용했다면 ‘말하기’를 다시 탭하세요.</string>
+    <string name="setup_voice_review">앱 아이콘을 길게 누른 뒤 앱 정보 › 권한 › 마이크를 탭하세요.</string>
+</resources>
