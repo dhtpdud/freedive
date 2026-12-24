@@ -124,11 +124,14 @@ internal fun ControlScreen.tabGroupContains(target: ControlTarget, requireCollec
 }
 
 private val directOpen = Regex(
-    """(?:please +)?(?:open|launch|bring up|pull up|switch to) +(.+?)[.!]?|请?(?:打开|启动) *(.+?)[。！]?""",
+    """(?:please +)?(?:open|launch|bring up|pull up|switch to) +(.+?)[.!]?|请?(?:打开|启动) *(.+?)[。！]?|""" +
+        """(?:(?:아니|그냥|이제|빨리),? +)*(.+?)(?: 앱을?)? *(?:좀 *)?(?:열어|켜|실행해|띄워) *""" +
+        """(?:줘|줘요|주세요|줄래|줄래요|봐|봐요|보세요|보라고|달라고)[.!?]?""",
     RegexOption.IGNORE_CASE
 )
 private val relativeName = Regex(
-    """it|this|that|(?:this|that|the other|the previous|the same) (?:one|app|button)|它|这个|那个|另一个应用""",
+    """it|this|that|(?:this|that|the other|the previous|the same) (?:one|app|button)|它|这个|那个|另一个应用|""" +
+        """[그이저](?:거|것|걸|게)?(?: 앱)?|다른 (?:거|것|앱)""",
     RegexOption.IGNORE_CASE
 )
 
@@ -147,8 +150,15 @@ internal fun String.pointedLabel(): String? {
 // Match the entire command. A partial name, a question or another instruction must go to the model.
 internal fun String.requestedLaunchLabel(): String? {
     val match = directOpen.matchEntire(this) ?: return null
-    val label = match.groupValues.drop(1).first { it.isNotEmpty() }
+    val label = match.groupValues.drop(1).first { it.isNotEmpty() }.withoutObjectMarker()
     return label.takeIf { validAppName(it) && !relativeName.matches(it) && itemPosition() == null }
+}
+
+// Korean marks an object with 을 after a final consonant and 를 after a vowel. A name like 마을 keeps its ending.
+private fun String.withoutObjectMarker(): String {
+    val before = getOrNull(length - 2) ?: return this
+    val closed = if (before in '가'..'힣') (before - '가') % 28 != 0 else null
+    return if (endsWith('을') && closed != false || endsWith('를') && closed != true) dropLast(1) else this
 }
 
 internal fun String.explicitLaunch(app: String) = requestedLaunchLabel()?.equals(app, true) == true

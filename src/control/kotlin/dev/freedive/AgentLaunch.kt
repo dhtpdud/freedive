@@ -18,6 +18,10 @@ internal fun Context.agentDirectory() = AppDirectory(this) { label, pkg ->
 
 internal fun List<LaunchableApp>.uniqueApp(label: String) = singleOrNull { it.label.equals(label, true) }
 
+// A model can translate an app's name. Only the user's complete launch request can correct it.
+internal fun List<LaunchableApp>.launchLabel(proposed: String, goal: String) =
+    (uniqueApp(proposed) ?: goal.requestedLaunchLabel()?.let(::uniqueApp))?.label ?: proposed
+
 // Use a handler only inside the selected package. Otherwise just open the app.
 internal fun Context.appSearchIntent(app: LaunchableApp, query: String): Intent {
     val search = Intent(Intent.ACTION_SEARCH).setPackage(app.packageName).putExtra(SearchManager.QUERY, query)

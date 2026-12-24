@@ -326,7 +326,7 @@ internal class AgentProgress(private val goal: String, previous: PreviousExchang
             resuming || !goal.supplies(label) -> Decision.REVIEW
             else -> Decision.DIRECT
         }
-        if (!goal.supplies(label)) return Decision.REVIEW
+        if (!goal.supplies(label) && !goal.explicitLaunch(label)) return Decision.REVIEW
         val clause = nextStep?.text ?: goal
         val instruction = controlLiteral.replace(clause, " ")
         val destination = destinationSuffix.find(instruction)?.groupValues?.get(1)

@@ -1726,7 +1726,8 @@ internal class AgentRun(
 
     private fun launch(proposal: AgentAction.Launch) {
         proposedTab = (proposal as? AgentAction.Open)?.takeIf { journal.turns == 1 && it.target != null }
-        val action = journal.progress.checkedLaunch(proposal, conversation)
+        val named = if (proposal is AgentAction.Open) proposal.copy(app = apps.launchLabel(proposal.app, goal)) else proposal
+        val action = journal.progress.checkedLaunch(named, conversation)
         if (action is AgentAction.Open && action.target != null && !goal.supplies(action.target)) {
             return retry("That target was not named. Open the app alone and use its current screen.")
         }

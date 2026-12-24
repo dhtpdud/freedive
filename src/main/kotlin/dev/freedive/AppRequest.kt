@@ -24,7 +24,7 @@ private val reserved = setOf(
     "tide", "reef", "潮汐", "珊瑚礁", "freedive tools", "freedive", "freedive assist", "freedive assistant",
     "freedive 助手", "freedive control", "freedive 控制"
 )
-private const val APP_WORD = "[A-Za-z0-9\\u3400-\\u9fff]+"
+private const val APP_WORD = "[A-Za-z0-9\\u3400-\\u9fff\\uac00-\\ud7a3]+"
 private val appName = Regex("$APP_WORD(?:[ '’-]$APP_WORD)*")
 private val instruction = Regex(
     """(?:^|[^a-z0-9])(?:and|or|also|then|next|before|after|except|without|don't|don’t|no|not|never|""" +
@@ -40,7 +40,8 @@ private val instruction = Regex(
         """|.(?:拍(?:一?张)?照|搜.)""" +
         """|[^a-z0-9]plus[^a-z0-9]|.(?:同时|随后|顺便|还有).""" +
         """|然后|接着|再|.[和与跟]|^[和与跟](?: |$)|或|以及|并|不要|别|不|忽略|启动|打开|删除|发送|安装|授权|确认|取消|点击""" +
-        """|开始|倒计时|拨打|付款|购买|分享|搜索|导航|允许|卸载"""
+        """|开始|倒计时|拨打|付款|购买|分享|搜索|导航|允许|卸载""" +
+        """|그리고|말고|(?:열|켜|하|지우|보내)고 |삭제|전송|보내|설치|허용|승인|취소|결제|구매|송금"""
 )
 
 // Keep the whole label. Never remove hidden characters or accept a partial name.

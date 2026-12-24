@@ -60,6 +60,8 @@ Each language has phrases for 22 [destinations](../src/main/kotlin/dev/freedive/
 - Apps include Camera, Calculator, Maps, Browser, Alarms, Calendar, Contacts, Files, Gallery and Music.
 - Settings pages include the main Settings screen, Wi-Fi, Bluetooth, Display, Sound, Battery Saver, Apps, Network, Storage, Language, Date and Time, and Accessibility.
 
+Control also opens another installed app by its full name in English, Korean or Chinese, as in “Open Tides” or `파도톡 켜 줘`. Longer Korean tasks need a connected model. Turn off **Quick navigation** to review each step.
+
 Opening a settings page leaves the setting unchanged. Opening Camera leaves taking a photo to you.
 
 With direct requests enabled, an exact command can open a destination immediately. Some questions, such as `¿Puedes abrir la cámara?` or `Wo finde ich die Anzeigeeinstellungen?`, produce a suggestion to review. Question forms cover a smaller set of languages. See [the vocabulary](../src/main/kotlin/dev/freedive/MultilingualRequests.kt) for the current list.
