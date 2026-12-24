@@ -26,7 +26,8 @@ internal class PipDirectory(
             val operation = text.removeSuffix(rest).trimEnd().substringAfterLast(' ')
             return apps.mapNotNullTo(linkedSetOf()) { app ->
                 app.label.takeIf { name ->
-                    text.supplies(name) && (rest.isBlank() || !operation.equals(name, true) || rest.supplies(name))
+                    text.mentionsSpokenName(name) ||
+                        text.supplies(name) && (rest.isBlank() || !operation.equals(name, true) || rest.supplies(name))
                 }
             }
         }

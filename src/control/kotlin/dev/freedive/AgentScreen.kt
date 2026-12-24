@@ -548,7 +548,17 @@ internal fun String.mentions(name: String): Boolean {
     if (name.isBlank()) return false
     if (asciiMismatch(name)) return false
     val edge = """[\p{L}\p{M}\p{N}]"""
-    return Regex("(?<!$edge)" + Regex.escape(name) + "(?!$edge)", RegexOption.IGNORE_CASE).containsMatchIn(this)
+    return Regex("(?<!$edge)" + Regex.escape(name) + name.particles() + "(?!$edge)", RegexOption.IGNORE_CASE)
+        .containsMatchIn(this)
+}
+
+// Korean attaches particles to a name. Several depend on its final consonant, so 사과 never names 사.
+private fun String.particles(): String {
+    val final = last().takeIf { it in '가'..'힣' }?.let { (it - '가') % 28 }
+    val closed = if (final == 0) "" else "|을|은|이|과|이랑|이?라고|이라는|으로(?:는|도|만)?"
+    val open = if (final == null || final == 0) "|를|는|가|와|랑|라고|라는" else ""
+    val toward = if (final == null || final == 0 || final == 8) "|로(?:는|도|만)?" else ""
+    return "(?:(?:에서|에게|한테|까지|부터)(?:는|도|만)?|에|의|도|만$closed$open$toward)?"
 }
 
 // Most visible labels are unrelated. Keep the Unicode matcher for all possible hits.
@@ -755,7 +765,7 @@ internal fun String.supplies(value: String): Boolean {
     if (filterNot(Char::isWhitespace).asciiMismatch(joined)) return false
     val edge = """[\p{L}\p{M}\p{N}]"""
     val literal = joined.map { Regex.escape(it.toString()) }.joinToString("""[\p{Z}\s]*""")
-    return Regex("(?<!$edge)$literal(?!$edge)", RegexOption.IGNORE_CASE).containsMatchIn(this)
+    return Regex("(?<!$edge)$literal${joined.particles()}(?!$edge)", RegexOption.IGNORE_CASE).containsMatchIn(this)
 }
 
 private fun Char.isIdeographic() = Character.isIdeographic(code)
@@ -765,7 +775,8 @@ private val personalQuery = Regex(
     """\b(?:my|our|patient|diagnosis|prescription|lab results?|bank statement|medical records?|""" +
         """tax return|salary|home location|current location)\b|""" +
         """\b[0-9]{1,5} +(?:[\p{L}.'’-]+ +){1,5}(?:street|st|avenue|ave|lane|ln|road|rd|boulevard|blvd|drive|dr|court|ct|way|place|pl)\b|""" +
-        """\b[0-9]{5}(?:-[0-9]{4})?\b|\b[A-Z][0-9][A-Z] ?[0-9][A-Z][0-9]\b|我的|住址|病历|处方|税单|工资""",
+        """\b[0-9]{5}(?:-[0-9]{4})?\b|\b[A-Z][0-9][A-Z] ?[0-9][A-Z][0-9]\b|我的|住址|病历|处方|税单|工资|""" +
+        """집 ?주소|현재 ?위치|처방전|진단서|진료 ?기록|급여|연봉""",
     RegexOption.IGNORE_CASE
 )
 

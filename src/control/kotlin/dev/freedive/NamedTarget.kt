@@ -161,7 +161,7 @@ private fun String.withoutObjectMarker(): String {
     return if (endsWith('을') && closed != false || endsWith('를') && closed != true) dropLast(1) else this
 }
 
-internal fun String.explicitLaunch(app: String) = requestedLaunchLabel()?.equals(app, true) == true
+internal fun String.explicitLaunch(app: String) = requestedLaunchLabel()?.isAppName(app) == true
 
 private val correctionStart = Regex("""^actually,? +""", RegexOption.IGNORE_CASE)
 private val correctionEnd = Regex(""" +instead[.!?]?$""", RegexOption.IGNORE_CASE)

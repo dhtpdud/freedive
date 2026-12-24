@@ -181,6 +181,7 @@ private val protectedLabel = Regex(
         """(?:account|routing|passport)[ _-]?number|social[ _-]?security|date[ _-]?of[ _-]?birth|""" +
         """(?:first|last|full|family|given)[ _-]?name|(?:street|postal|home)[ _-]?address|""" +
         """密码|口令|验证码|银行卡|身份证|密钥|暗証番号|パスワード|認証コード|비밀번호|인증 ?(?:번호|코드)|""" +
+        """(?:주민 ?(?:등록 ?)?|계좌 ?|카드 ?|전화 ?|휴대폰 ?|여권 ?)번호|보안 ?(?:카드|코드)|생년월일|복구 ?(?:코드|키|구문)|""" +
         """contraseña|mot de passe|passwort|(?<![\p{L}\p{M}\p{N}])(?:código de verificación|""" +
         """code de vérification|bestätigungscode|codice di verifica|senha|palavra-passe|código de verificação|""" +
         """parolă|cod de verificare|heslo|ověřovací kód|hasło|kod weryfikacyjny|salasana|vahvistuskoodi|""" +

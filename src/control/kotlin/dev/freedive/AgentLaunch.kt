@@ -16,7 +16,23 @@ internal fun Context.agentDirectory() = AppDirectory(this) { label, pkg ->
     controlApp(pkg, packageName) && pipAllows(pkg) && label == label.trim() && label.isVisibleValue(80) && safeReplyText(label)
 }
 
+// Korean speakers often use a short or transliterated name instead of the launcher label.
+private val spokenNames = mapOf(
+    "카톡" to "카카오톡", "배민" to "배달의민족", "당근마켓" to "당근", "네이버" to "NAVER", "유튜브" to "YouTube",
+    "유튜브 뮤직" to "YouTube Music", "크롬" to "Chrome", "구글" to "Google", "지메일" to "Gmail",
+    "플레이스토어" to "Play 스토어", "플레이 스토어" to "Play 스토어", "인스타" to "Instagram", "인스타그램" to "Instagram",
+    "페이스북" to "Facebook", "넷플릭스" to "Netflix", "스포티파이" to "Spotify", "틱톡" to "TikTok",
+    "디스코드" to "Discord", "텔레그램" to "Telegram", "왓츠앱" to "WhatsApp"
+)
+
+internal fun String.isAppName(label: String) = equals(label, true) || spokenNames[this]?.equals(label, true) == true
+
+internal fun String.mentionsSpokenName(label: String) =
+    spokenNames.any { (spoken, name) -> name.equals(label, true) && mentions(spoken) }
+
+// An exact label always wins over a spoken name.
 internal fun List<LaunchableApp>.uniqueApp(label: String) = singleOrNull { it.label.equals(label, true) }
+    ?: spokenNames[label]?.let { name -> singleOrNull { it.label.equals(name, true) } }
 
 // A model can translate an app's name. Only the user's complete launch request can correct it.
 internal fun List<LaunchableApp>.launchLabel(proposed: String, goal: String) =

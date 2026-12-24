@@ -382,7 +382,7 @@ internal class PipRun(
                 directory.destinations, rows?.let(progress::triedHere).orEmpty(), learning?.hints(rows, progress.lastEffect),
                 separateDisplay = workspace != null, strategy = progress.strategy)
             val names = matchingApps.filter { name ->
-                apps.uniqueApp(name) != null && (page != null || goal.mentions(name))
+                apps.uniqueApp(name) != null && (page != null || goal.mentions(name) || goal.mentionsSpokenName(name))
             }
             val continuation = if (condition != null && mode != null && mode != PipMode.OPEN && view != null &&
                 progress.pending.isEmpty() && !progress.leavingDraft && !referenceTap) {
